@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.input{
+    width: 50rem;
+    height: 25px;
+}
+
+.pilihan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    margin: 20px;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.pilihan button{
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.pilihan button:hover {
+    cursor: pointer;
+}
+
+.s{
+    background-color: black;
+    color: white;
+}
+
+.navbar-bawah{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: flex-start;
+}
+
+.link{
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+    padding: 5px;
+    gap: 2px;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+}
+
+.video-wrap {
+    border: 0;
+    display: grid;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    position: absolute;
+    margin-left: 180px;
+    margin-top:15px;
+}
+
